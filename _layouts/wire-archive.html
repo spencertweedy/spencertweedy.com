@@ -22,9 +22,9 @@ layout: page
         </div>
     {% else %}
         {% if page.archive_type == "day" %}
-            {% include wire.html posts=page.wire_posts hide_dates=true %}
+            {% include wire.html posts=page.wire_posts hide_dates=true post_links=true %}
         {% else %}
-            {% include wire.html posts=page.wire_posts %}
+            {% include wire.html posts=page.wire_posts post_links=true hide_day_links=true %}
         {% endif %}
     {% endif %}
 

@@ -17,6 +17,8 @@ layout: base
     
     {{ content | markdownify }}
 
+    {% if page.collection == "wire" %}<p class="mt-4"><a href="{{ page.url }}" class="link text-xs">Link to this post <span class="">⚓︎</span></a></p>{% endif %}
+
     {% if page.collection == "wire" and page.tags != empty %}
         <p class="text-sm opacity-40">Tags:
             {% for tag in page.tags %}
