@@ -6,6 +6,15 @@
 [build.processing.html]
 	pretty_urls = false
 
+# Keep Jekyll Picture Tag's resized images between builds. It only skips
+# resizing when the output file already exists in _site, which Netlify
+# otherwise starts empty every time. Filenames include a hash of the source
+# image and settings, so a cached image can't go stale.
+[[plugins]]
+	package = "netlify-plugin-cache"
+	[plugins.inputs]
+		paths = ["_site/assets/images"]
+
 # Markdown mirror for BonBon (see _plugins/markdown_mirror.rb)
 [[headers]]
 	for = "/*.md"
