@@ -1,0 +1,35 @@
+---
+layout: page
+---
+
+<div class="space-y-12 md:space-y-16">
+    <nav class="text-xs -mt-2" aria-label="Breadcrumb">
+        <a href="{% link pages/wire.html %}" class="link">Blog</a>
+        {% for crumb in page.crumbs %} / <a href="{{ crumb.url }}" class="link">{{ crumb.label }}</a>{% endfor %}
+        {% if page.archive_type == "year" %}<span class="opacity-60">&middot; {{ page.wire_count }} posts</span>{% endif %}
+    </nav>
+
+    {% if page.archive_type == "year" %}
+        <div class="space-y-6">
+            {% for month in page.wire_months %}
+            <div>
+                <h3 class="mt-0 mb-2 font-bold"><a href="{{ month.url }}" class="link">{{ month.title }}</a> <span class="text-xs font-normal opacity-60">{{ month.count }} post{% if month.count != 1 %}s{% endif %}</span></h3>
+                <p class="text-sm">
+                    {% for day in month.days %}<a href="{{ day.url }}" class="link" title="{{ day.count }} post{% if day.count != 1 %}s{% endif %}">{{ day.label }}</a>{% unless forloop.last %} &middot; {% endunless %}{% endfor %}
+                </p>
+            </div>
+            {% endfor %}
+        </div>
+    {% else %}
+        {% if page.archive_type == "day" %}
+            {% include wire.html posts=page.wire_posts hide_dates=true %}
+        {% else %}
+            {% include wire.html posts=page.wire_posts %}
+        {% endif %}
+    {% endif %}
+
+    <nav class="flex justify-between gap-4 text-sm" aria-label="Archive navigation">
+        <div>{% if page.older %}<a href="{{ page.older.url }}" class="link" rel="prev">&larr; {{ page.older.label }}</a>{% endif %}</div>
+        <div class="text-right">{% if page.newer %}<a href="{{ page.newer.url }}" class="link" rel="next">{{ page.newer.label }} &rarr;</a>{% endif %}</div>
+    </nav>
+</div>
