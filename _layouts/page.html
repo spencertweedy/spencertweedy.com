@@ -13,6 +13,8 @@ layout: base
         <time class="block text-base font-bold -mt-2 mb-4" datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">{{ page.date | date: "%A, %e %b %Y" }}</time>
     {% endif %}
     
+    {% if page.link %}<div class="text-xs italic mb-4"><span class="opacity-60">Link:</span> <a href="{{ page.link }}" class="link">{{ page.link | split: "//" | last | split: "/" | first | remove_first: "www." }}</a></div>{% endif %}
+    
     {{ content | markdownify }}
 
     {% if page.collection == "wire" and page.tags != empty %}

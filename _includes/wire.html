@@ -8,11 +8,11 @@
             <article id="{{ post.slug }}" class="space-y-4 break-inside-avoid {% unless forloop.first %}mt-6 pt-6 border-t-2 border-dotted border-black/20 dark:border-white/10{% endunless %}">
                 {% if post.show_title %}<h4><a href="{{ post.url }}" class="link">{{ post.title }}</a></h4>{% endif %}
                 
-                {% if post.link %}<div class="text-xs font-sans italic"><span class="opacity-60">Link:</span> <a href="{{ post.link }}" class="link">{{ post.link | split: "//" | last | split: "/" | first | remove_first: "www." }}</a></div>{% endif %}
+                {% if post.link %}<div class="text-xs italic"><span class="opacity-60">Link:</span> <a href="{{ post.link }}" class="link">{{ post.link | split: "//" | last | split: "/" | first | remove_first: "www." }}</a></div>{% endif %}
                 
                 {{ post.content | markdownify }}
 
-                <div class="text-xs font-sans">
+                <div class="text-xs">
                     <a href="{{ post.url }}" class="link">Permalink <span class="">⚓︎</span></a>
                     {% if post.tags != empty %}
                         <p>Tags:
