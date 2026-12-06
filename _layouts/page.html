@@ -2,7 +2,7 @@
 layout: base
 ---
 
-<div class="text-base w-full mx-auto {% if page.width == 'constrained' %}max-w-[640px]{% else %}max-w-[880px]{% endif %}">
+<div class="text-base w-full mx-auto {% if page.width == 'constrained' %}max-w-[640px]{% else %}max-w-[1280px]{% endif %}">
     {% if page.show_title %}
         <h2>{{ page.title }}</h2>
     {% elsif page.title and page.collection != "wire" %}

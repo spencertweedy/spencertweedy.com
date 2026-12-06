@@ -28,7 +28,7 @@
 	}
 	
 	p {
-		@apply spacing-standard leading-[1.4];
+		@apply spacing-standard leading-[1.5];
 	}
 	
 	h2 + p,
