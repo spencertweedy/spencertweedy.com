@@ -3,7 +3,7 @@
     {% assign posts = wire_posts | group_by_exp: "post", "post.date | date: '%F'" | reverse %}
     {% for day in posts limit: include.limit %}
     <div>
-        {% unless include.hide_dates %}<h3 class="mt-0 mb-4 font-bold"><a href="/wire/{{ day.name | date: '%Y/%m/%d' }}/">{{ day.name | date: "%a, %e %b %Y" }}</a></h3>{% endunless %}
+        {% unless include.hide_dates %}<h3 class="mt-0 mb-4 font-bold"><a href="{{ day.name | wire_archive_url }}">{{ day.name | date: "%a, %e %b %Y" }}</a></h3>{% endunless %}
 
         {% for post in day.items reversed %}
             <article id="{{ post.slug }}" class="space-y-4 break-inside-avoid {% unless forloop.first %}mt-6 pt-6 border-t-2 border-dotted border-black/20 dark:border-white/10{% endunless %}">
@@ -25,7 +25,7 @@
             </article>
         {% endfor %}
         
-        {% unless include.hide_dates or include.hide_day_links %}<p class="mt-4"><a href="/wire/{{ day.name | date: '%Y/%m/%d' }}/" class="link text-xs">Link to this day <span class="">⚓︎</span></a></p>{% endunless %}
+        {% unless include.hide_dates or include.hide_day_links %}<p class="mt-4"><a href="{{ day.name | wire_archive_url }}" class="link text-xs">Link to this day <span class="">⚓︎</span></a></p>{% endunless %}
     </div>
     {% endfor %}
 
