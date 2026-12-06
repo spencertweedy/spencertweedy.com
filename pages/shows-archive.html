@@ -43,10 +43,8 @@ width: constrained
             acc[location].venues.add(show.Venue);
         }
 
-        if (show.Artist && Array.isArray(show.Artist)) {
-            show.Artist.forEach(artist => {
-                acc[location].artists.add(artist.value);
-            });
+        if (show.Artist) {
+            acc[location].artists.add(show.Artist);
         }
 
         return acc;
@@ -61,6 +59,9 @@ width: constrained
         lat: coords[loc.location]?.lat,
         lng: coords[loc.location]?.lng
     })).filter(loc => loc.lat && loc.lng);
+
+    // "A", "A and B", "A, B, and C"
+    const listFormat = new Intl.ListFormat('en', { style: 'long', type: 'conjunction' });
 
     // Function to determine marker style
     function getMarkerStyle(showCount) {
@@ -102,7 +103,7 @@ width: constrained
     marker.bindPopup(`
         <div style="min-width: 200px;">
             <h4 style="margin: 0 0 8px 0;">${loc.location}</h4>
-            <p style="margin: 4px 0;">${loc.shows} show${loc.shows > 1 ? 's' : ''} at ${loc.venues.length} venue${loc.venues.length > 1 ? 's' : ''}</p>
+            <p style="margin: 4px 0;">${loc.shows} show${loc.shows > 1 ? 's' : ''} at ${loc.venues.length} venue${loc.venues.length > 1 ? 's' : ''}${loc.artists.length ? ` with ${listFormat.format(loc.artists)}` : ''}</p>
             <p style="margin: 4px 0; font-size: 13px;">${loc.venues.slice(0, 3).join(', ')}${loc.venues.length > 3 ? '...' : ''}</p>
         </div>
     `);

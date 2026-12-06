@@ -15,7 +15,7 @@ layout: base
     
     {% if page.link %}<div class="text-xs italic mb-4"><span class="opacity-60">Link:</span> <a href="{{ page.link }}" class="link">{{ page.link | split: "//" | last | split: "/" | first | remove_first: "www." }}</a></div>{% endif %}
     
-    {{ content | markdownify }}
+    {{ content }}
 
     {% if page.collection == "wire" %}<p class="mt-4"><a href="{{ page.url }}" class="link text-xs">Link to this post <span class="">⚓︎</span></a></p>{% endif %}
 

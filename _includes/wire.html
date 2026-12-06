@@ -11,7 +11,7 @@
                 
                 {% if post.link %}<div class="text-xs italic"><span class="opacity-60">Link:</span> <a href="{{ post.link }}" class="link">{{ post.link | split: "//" | last | split: "/" | first | remove_first: "www." }}</a></div>{% endif %}
                 
-                {{ post.content | markdownify }}
+                {{ post.content }}
 
                 {% if include.post_links %}<p><a href="{{ post.url }}" class="link text-xs">Link to this post <span class="">⚓︎</span></a></p>{% endif %}
 
