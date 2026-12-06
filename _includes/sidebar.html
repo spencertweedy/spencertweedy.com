@@ -5,7 +5,7 @@
             {%- assign sorted = "" | split: "" -%}
             {%- assign years = site.releases | group_by: "year" | sort: "name" | reverse -%}
             {%- for year in years -%}
-                {%- assign items = year.items | sort: "date" -%}
+                {%- assign items = year.items | sort: "date" | reverse -%}
                 {%- assign sorted = sorted | concat: items -%}
             {%- endfor -%}
             
