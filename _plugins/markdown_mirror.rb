@@ -10,8 +10,8 @@
 #
 # Also writes a generated home page (/index.md), a wire archive (/wire.md),
 # and the BonBon site files in /.well-known/ (toc.opml, bonbon.json), plus
-# per-section tables of contents in /wire/.well-known/ and
-# /observations/.well-known/.
+# per-section tables of contents at /wire/toc.opml and
+# /observations/toc.opml (Netlify only publishes the root .well-known/).
 #
 # Spec: https://github.com/scripting/bonBon/blob/main/docs/bonbonSkillFromClaude.md
 
@@ -246,9 +246,9 @@ module MarkdownMirror
 
       # Tables of contents.
       to_entry = ->(d) { { date: day_of(d), text: d.data["title"], url: "#{site_url}#{md_url(d.url)}" } }
-      write(dest, "/wire/.well-known/toc.opml",
+      write(dest, "/wire/toc.opml",
             opml("Wire", dated_outline(wire.map(&to_entry), 2)))
-      write(dest, "/observations/.well-known/toc.opml",
+      write(dest, "/observations/toc.opml",
             opml("Observations", dated_outline(obs.map(&to_entry), 2)))
 
       top_pages, obs_pages = pages.sort_by(&:url).partition { |p| p.url.count("/") == 1 }
@@ -256,11 +256,11 @@ module MarkdownMirror
       top_pages.each { |p| top << link_node(p.data["title"], "#{site_url}#{md_url(p.url)}", 2) }
       top << "    <outline text=\"Wire\">"
       top << link_node("All posts", "#{site_url}/wire.md", 3)
-      top << %(      <outline type="include" url="#{site_url}/wire/.well-known/toc.opml"/>)
+      top << %(      <outline type="include" url="#{site_url}/wire/toc.opml"/>)
       top << "    </outline>"
       top << "    <outline text=\"Observations\">"
       obs_pages.each { |p| top << link_node(p.data["title"], "#{site_url}#{md_url(p.url)}", 3) }
-      top << %(      <outline type="include" url="#{site_url}/observations/.well-known/toc.opml"/>)
+      top << %(      <outline type="include" url="#{site_url}/observations/toc.opml"/>)
       top << "    </outline>"
       if news&.any?
         top << "    <outline text=\"Observations newsletters\">"
