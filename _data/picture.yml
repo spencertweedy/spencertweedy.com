@@ -1,21 +1,36 @@
 # Additional settings for Jekyll Picture Tag plug-in
+#
+# `sizes` tells browsers how wide each image is shown, so they can pick the
+# smallest file from `widths` that looks sharp. The main column is capped at
+# 550px, and below that it's the viewport minus 32px of page padding.
 
-# Based off Tailwind defaults
 media_queries:
-  sm: 'max-width: 640px'
-  md: 'max-width: 768px'
+  # Viewport narrower than the main column at full width (550px + padding)
+  narrow: 'max-width: 581px'
+  # Below Tailwind's sm: breakpoint
+  mobile: 'max-width: 639px'
 
 presets:
+  # Images in the main column, e.g. in wire posts
   default:
     widths: [400, 600, 800, 1200]
     sizes:
-      md: 800px
-      sm: 600px
-    size: 100vw
+      narrow: calc(100vw - 32px)
+    size: 550px
+
+  # Release grid (_includes/release-carousel.html): 2 columns below sm:,
+  # 4 above, with 8px gaps
   release:
     widths: [100, 200, 300]
     fallback_width: 300
     sizes:
-      md: 300px
-      sm: 200px
-    size: 100px
+      mobile: calc(50vw - 20px)
+    size: 132px
+
+  # Release list thumbnails (_includes/releases.html): w-10, sm:w-12
+  release-thumb:
+    widths: [100, 200]
+    fallback_width: 100
+    sizes:
+      mobile: 40px
+    size: 48px
