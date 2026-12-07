@@ -38,7 +38,6 @@ defaults:
     values:
       artist: ''
       year: ''
-      color: ''
       listen: ''
       image: ''
       role: ''
@@ -56,11 +55,7 @@ author: Spencer Tweedy
 url: https://spencertweedy.com
 subscribe_url: https://spencertweedy.substack.com # keep this up-to-date with _redirects
 twitter: spencertweedy
-facebook: spencertweedy
-instagram: spencertweedy
-obs_twitter: spencertweedy
 obs_instagram: observationsinc
-# typekit: ejh7rbn
 locale: Chicago
 github_repo: https://github.com/spencertweedy/spencertweedy.com
 markdown: kramdown

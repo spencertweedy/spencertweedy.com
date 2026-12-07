@@ -1,7 +1,4 @@
 {
-  "dependencies": {
-    "postcss-import": "^14.0.2"
-  },
   "devDependencies": {
     "autoprefixer": "^10.4.19",
     "concurrently": "^7.6.0",
