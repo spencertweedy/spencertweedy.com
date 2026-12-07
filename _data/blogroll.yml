@@ -1,0 +1,30 @@
+# Blogroll, shown in the sidebar (_includes/sidebar.html), sorted by name.
+
+- name: Aquarium Drunkard
+  url: https://aquariumdrunkard.com/
+- name: Atoms vs Bits
+  url: https://www.atvbt.com/
+- name: Block Club Chicago
+  url: https://blockclubchicago.org/
+- name: Café Anne
+  url: https://annekadet.substack.com/
+- name: Chicago Reader
+  url: https://chicagoreader.com/
+- name: Craig Mod
+  url: https://craigmod.com/
+- name: Daring Fireball
+  url: https://daringfireball.net/
+- name: Ftrain
+  url: https://ftrain.com/
+- name: Interconnected
+  url: https://interconnected.org/home
+- name: Jason Ashworth
+  url: https://www.jasongordonashworth.com/
+- name: kottke.org
+  url: https://kottke.org/
+- name: Robin Sloan
+  url: https://www.robinsloan.com/lab/
+- name: Simon Willison
+  url: https://simonwillison.net/
+- name: Unsung
+  url: https://unsung.aresluna.org/

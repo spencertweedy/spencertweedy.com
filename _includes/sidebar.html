@@ -32,7 +32,17 @@
             </ul>
             <p><a href="{% link pages/shows.html %}">More info &rarr;</a></p>
         </div>
-        
+
+        <div>
+            <h5>Blogroll</h5>
+            <ul>
+            {%- assign blogroll = site.data.blogroll | sort_natural: "name" -%}
+            {%- for blog in blogroll -%}
+                <li><a href="{{ blog.url }}">{{ blog.name }}</a></li>
+            {%- endfor -%}
+            </ul>
+        </div>
+
         <div class="lg:sticky lg:top-4">
             <img src="{% link assets/drums.gif %}" alt="A little animated drummer">
         </div>
