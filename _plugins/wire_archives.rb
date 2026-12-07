@@ -114,7 +114,6 @@ module Jekyll
         page = PageWithoutAFile.new(site, site.source, url.delete_prefix("/"), "index.html")
         page.data = data.merge(
           "layout"       => "wire-archive",
-          "width"        => "constrained",
           "archive_type" => type,
         )
         page.content = ""

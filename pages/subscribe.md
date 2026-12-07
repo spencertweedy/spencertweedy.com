@@ -1,7 +1,6 @@
 ---
 layout: page
 permalink: "/subscribe"
-width: constrained
 title: Subscribe
 ---
 

@@ -2,7 +2,6 @@
 title: Books
 permalink: "/books"
 layout: page
-width: constrained
 ---
 
 [Mirror Sound]({% link pages/mirror-sound.html %}) (2020) is about making records

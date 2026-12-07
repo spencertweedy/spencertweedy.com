@@ -2,7 +2,6 @@
 layout: page
 title: "Blog"
 permalink: "/wire"
-width: constrained
 ---
 
 {% assign wire_years = site.wire | group_by_exp: "post", "post.date | date: '%Y'" | reverse %}

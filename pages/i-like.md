@@ -2,7 +2,6 @@
 layout: page
 title: "I Like"
 permalink: "/i-like"
-width: constrained
 ---
 
 ### Drummers (not exhaustive!)

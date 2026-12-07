@@ -2,7 +2,6 @@
 layout: page
 title: Colophon
 permalink: "/colophon"
-width: constrained
 ---
 
 Gradually improving this website is like a [worry stone](https://ethanmarcotte.com/wrote/let-a-website-be-a-worry-stone/). I come back to it when I want to soothe myself with something comprehensible, puzzle-like, and expressive.

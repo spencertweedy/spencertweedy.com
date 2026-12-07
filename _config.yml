@@ -31,7 +31,6 @@ defaults:
       type: "wire"
     values:
       layout: "page"
-      width: "constrained"
   - scope:
       path: ''
       type: observations

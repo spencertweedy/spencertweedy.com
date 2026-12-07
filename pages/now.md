@@ -2,7 +2,6 @@
 layout: page
 permalink: "/now"
 title: "What I’m Up to Right Now"
-width: constrained
 ---
 
 - recording with friends and family

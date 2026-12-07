@@ -2,28 +2,26 @@
 layout: base
 ---
 
-<div class="text-base w-full mx-auto {% if page.width == 'constrained' %}max-w-[640px]{% else %}max-w-[1280px]{% endif %}">
-    {% if page.show_title %}
-        <h2>{{ page.title }}</h2>
-    {% elsif page.title and page.collection != "wire" %}
-        <h2>{{ page.title }}</h2>
-    {% endif %}
-    
-    {% if page.date %}
-        <time class="block text-base font-bold -mt-2 mb-4" datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">{{ page.date | date: "%A, %e %b %Y" }}</time>
-    {% endif %}
-    
-    {% if page.link %}<div class="text-xs italic mb-4"><span class="opacity-60">Link:</span> <a href="{{ page.link }}" class="link">{{ page.link | split: "//" | last | split: "/" | first | remove_first: "www." }}</a></div>{% endif %}
-    
-    {{ content }}
+{% if page.show_title %}
+    <h2>{{ page.title }}</h2>
+{% elsif page.title and page.collection != "wire" %}
+    <h2>{{ page.title }}</h2>
+{% endif %}
 
-    {% if page.collection == "wire" %}<p class="mt-4"><a href="{{ page.url }}" class="link text-xs">Link to this post <span class="">⚓︎</span></a></p>{% endif %}
+{% if page.date %}
+    <time class="block text-base font-bold -mt-2 mb-4" datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">{{ page.date | date: "%A, %e %b %Y" }}</time>
+{% endif %}
 
-    {% if page.collection == "wire" and page.tags != empty %}
-        <p class="text-sm opacity-40">Tags:
-            {% for tag in page.tags %}
-                {{ tag }}{% unless forloop.last %}, {% endunless %}
-            {% endfor %}
-        </p>
-    {% endif %}
-</div>
+{% if page.link %}<div class="text-xs italic mb-4"><span class="opacity-60">Link:</span> <a href="{{ page.link }}" class="link">{{ page.link | split: "//" | last | split: "/" | first | remove_first: "www." }}</a></div>{% endif %}
+
+{{ content }}
+
+{% if page.collection == "wire" %}<p class="mt-4"><a href="{{ page.url }}" class="link text-xs">Link to this post <span class="">⚓︎</span></a></p>{% endif %}
+
+{% if page.collection == "wire" and page.tags != empty %}
+    <p class="text-sm opacity-40">Tags:
+        {% for tag in page.tags %}
+            {{ tag }}{% unless forloop.last %}, {% endunless %}
+        {% endfor %}
+    </p>
+{% endif %}
