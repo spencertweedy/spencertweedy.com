@@ -10,10 +10,6 @@ collections:
     output: true
     permalink: "/observations/:title/"
     sort_by: datestamp
-  posts:
-    title: Posts
-    output: true
-    layout: post
   releases:
     title: Releases
     output: false
@@ -36,13 +32,6 @@ defaults:
       type: observations
     values:
       layout: obs-post
-  - scope:
-      path: ''
-      type: posts
-    values:
-      layout: post
-      image: 
-      image_caption: 
   - scope:
       path: ''
       type: releases
