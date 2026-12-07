@@ -25,21 +25,8 @@
 		{%- else -%}
 			{{ site.description }}
 		{%- endif -%}">
-	<meta property="og:image" content="
-		{%- if page.layout contains 'obs' -%}
-			{{ site.url }}{% link assets/obs-social.png %}
-		{%- elsif page.feature_image -%}
-			{{ page.feature_image | prepend: site.url }}
-		{%- else -%}
-			{{ site.cover_photo_path | prepend: site.url }}
-		{%- endif -%}">
-	<meta property="og:image:alt" content="
-		{%- if page.layout contains 'obs' -%}
-			The Observations blog logo
-		{%- elsif page.feature_image -%}
-		{%- else -%}
-			A black-and-white photo of Spencer Tweedy playing drums in a recording studio
-		{%- endif -%}">
+	<meta property="og:image" content="{{ site.url }}{% link assets/obs-social.png %}">
+	<meta property="og:image:alt" content="The Observations blog logo">
 	<meta property="og:url" content="{{ page.url | replace:'index.html','' | prepend: site.url }}">
 	<meta property="og:site_name" content="{{ site.title }}">
 	<meta name="twitter:card" content="summary_large_image">

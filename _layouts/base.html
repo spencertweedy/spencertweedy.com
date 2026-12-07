@@ -47,12 +47,12 @@
         {%- if page.feature_image -%}
             {{ page.feature_image | prepend: site.url }}
         {%- else -%}
-            {{ site.cover_photo_path | prepend: site.url }}
+            {{ site.url }}{% link _uploads/colbert.png %}
         {%- endif -%}">
     <meta property="og:image:alt" content="
         {%- if page.feature_image -%}
         {%- else -%}
-            A black-and-white photo of Spencer Tweedy playing drums in a recording studio
+            Spencer Tweedy plays drums on The Late Show with Stephen Colbert
         {%- endif -%}">
     <meta property="og:url" content="{{ page.url | replace:'index.html','' | prepend: site.url }}">
     <meta property="og:site_name" content="{{ site.title }}">
