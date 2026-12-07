@@ -33,7 +33,7 @@ layout: page
                 location: location,
                 shows: 0,
                 venues: new Set(),
-                artists: new Set()
+                artists: new Map() // artist -> number of shows
             };
         }
 
@@ -43,7 +43,7 @@ layout: page
         }
 
         if (show.Artist) {
-            acc[location].artists.add(show.Artist);
+            acc[location].artists.set(show.Artist, (acc[location].artists.get(show.Artist) || 0) + 1);
         }
 
         return acc;
@@ -54,13 +54,22 @@ layout: page
         location: loc.location,
         shows: loc.shows,
         venues: Array.from(loc.venues),
-        artists: Array.from(loc.artists),
+        // Most frequent first
+        artists: [...loc.artists].sort((a, b) => b[1] - a[1]).map(([artist]) => artist),
         lat: coords[loc.location]?.lat,
         lng: coords[loc.location]?.lng
     })).filter(loc => loc.lat && loc.lng);
 
     // "A", "A and B", "A, B, and C"
     const listFormat = new Intl.ListFormat('en', { style: 'long', type: 'conjunction' });
+
+    // Up to MAX_ARTISTS names, then "N others": "A, B, C, and 4 others"
+    const MAX_ARTISTS = 3;
+    function artistList(artists) {
+        if (artists.length <= MAX_ARTISTS + 1) return listFormat.format(artists);
+        const rest = artists.length - MAX_ARTISTS;
+        return listFormat.format([...artists.slice(0, MAX_ARTISTS), `${rest} others`]);
+    }
 
     // Function to determine marker style
     function getMarkerStyle(showCount) {
@@ -102,7 +111,7 @@ layout: page
     marker.bindPopup(`
         <div style="min-width: 200px;">
             <h4 style="margin: 0 0 8px 0;">${loc.location}</h4>
-            <p style="margin: 4px 0;">${loc.shows} show${loc.shows > 1 ? 's' : ''} at ${loc.venues.length} venue${loc.venues.length > 1 ? 's' : ''}${loc.artists.length ? ` with ${listFormat.format(loc.artists)}` : ''}</p>
+            <p style="margin: 4px 0;">${loc.shows} show${loc.shows > 1 ? 's' : ''} at ${loc.venues.length} venue${loc.venues.length > 1 ? 's' : ''}${loc.artists.length ? ` with ${artistList(loc.artists)}` : ''}</p>
             <p style="margin: 4px 0; font-size: 13px;">${loc.venues.slice(0, 3).join(', ')}${loc.venues.length > 3 ? '...' : ''}</p>
         </div>
     `);
