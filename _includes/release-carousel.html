@@ -2,7 +2,7 @@
 {% assign secondary = include.secondary_artist | strip %}
 
 <div class="space-y-2 my-4">
-    <div class="grid grid-cols-2 md:grid-cols-4 gap-2">
+    <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
         {% if artist.size > 0 %}
             {% assign releases = site.releases | where_exp: "release", "release.artist == artist or release.artist == secondary" | sort: "year" | reverse %}
         {% elsif include.show_featured == true %}
@@ -16,7 +16,7 @@
                     {% if include.show_featured == true %}
                         <div class="leading-[1.2] mt-1 text-sm line-clamp-2">{{ release.artist }}</div>
                     {% else %}
-                        <div class="leading-[1.2] mt-1 text-sm md:text-xs lowercase opacity-40 line-clamp-2">{{ release.role }}</div>
+                        <div class="leading-[1.2] mt-1 text-sm sm:text-xs lowercase opacity-40 line-clamp-2">{{ release.role }}</div>
                     {% endif %}
                 </a>
             </div>

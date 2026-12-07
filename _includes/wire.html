@@ -1,4 +1,4 @@
-<div class="space-y-12 md:space-y-16">
+<div class="space-y-12 sm:space-y-16">
     {% assign wire_posts = include.posts | default: site.wire %}
     {% assign posts = wire_posts | group_by_exp: "post", "post.date | date: '%F'" | reverse %}
     {% for day in posts limit: include.limit %}
