@@ -1,5 +1,6 @@
 ---
 title: "Bottom of an Afternoon"
+date: 2026-05-05
 artist: Case Oats
 year: "2026"
 image: /releases/boaa.jpg

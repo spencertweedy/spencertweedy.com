@@ -2,7 +2,6 @@
 title: About Me
 permalink: "/about"
 layout: page
-width: constrained
 ---
 
 I’m a drummer and a writer in Chicago. Some people call me Spoon. I love to [record]({% link pages/music.html %}) and [tour]({% link pages/shows.html %}).

@@ -2,7 +2,6 @@
 title: Sponsor spencertweedy.com
 permalink: "/sponsor"
 layout: page
-width: constrained
 ---
 
 Beginning in January 2027, I’ll be offering weekly sponsorships for my blog and newsletter.

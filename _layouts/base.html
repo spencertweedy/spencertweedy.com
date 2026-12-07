@@ -23,7 +23,6 @@
     <meta name="theme-color" content="rgb(23 23 23)">
 
     <!-- Import stylesheets -->
-    {% if site.typekit %}<link rel="stylesheet" href="https://use.typekit.net/{{ site.typekit }}.css">{% endif %}
     <link rel="stylesheet" href="{% link assets/stylesheets/postcss_dist/main.css %}">
 
     <!-- Link favicons -->
@@ -48,12 +47,12 @@
         {%- if page.feature_image -%}
             {{ page.feature_image | prepend: site.url }}
         {%- else -%}
-            {{ site.cover_photo_path | prepend: site.url }}
+            {{ site.url }}{% link _uploads/colbert.png %}
         {%- endif -%}">
     <meta property="og:image:alt" content="
         {%- if page.feature_image -%}
         {%- else -%}
-            A black-and-white photo of Spencer Tweedy playing drums in a recording studio
+            Spencer Tweedy plays drums on The Late Show with Stephen Colbert
         {%- endif -%}">
     <meta property="og:url" content="{{ page.url | replace:'index.html','' | prepend: site.url }}">
     <meta property="og:site_name" content="{{ site.title }}">
@@ -63,15 +62,11 @@
     <!-- Analytics -->
     {% if jekyll.environment == "production" %}<script defer data-domain="spencertweedy.com" src="https://plausible.spencertweedy.com/js/script.outbound-links.tagged-events.js"></script>{% endif %}
     
-    <!-- Micropub -->
-    <link rel="indieauth-metadata" href="https://indiekey.id/.well-known/oauth-authorization-server/s/0etqtwacbhhmc4z1">
-    <link rel="authorization_endpoint" href="https://indiekey.id/s/0etqtwacbhhmc4z1/auth">
-    <link rel="token_endpoint" href="https://indiekey.id/token">
-    <link rel="micropub" href="https://spencertweedy.com/.netlify/functions/micropub">
+    <!-- Identity -->
     <link rel="me" href="https://github.com/spencertweedy">
 </head>
 
-<body class="grid lg:grid-cols-[550px_360px] lg:grid-rows-[auto_auto_1fr_auto] lg:justify-between gap-12 px-4 lg:px-8 py-8 mx-auto max-w-[550px] lg:max-w-none">
+<body class="grid grid-cols-1 lg:grid-cols-[550px_360px] lg:grid-rows-[auto_auto_1fr_auto] lg:justify-between gap-12 px-4 lg:px-8 py-8 mx-auto max-w-[550px] lg:max-w-none">
     <a href="#site-content" class="sr-only">Skip to content</a>
     
     <header id="site-header" class="lg:col-start-2 lg:row-start-1 space-y-4">
@@ -103,45 +98,7 @@
         {{ content }}
     </main>
     
-    <aside class="lg:col-start-2 lg:row-start-3 space-y-8">
-        <div>
-            <h5>Recent releases</h5>
-        
-            {% assign sorted = "" | split: "" %}
-            {% assign years = site.releases | group_by: "year" | sort: "name" | reverse %}
-            {% for year in years %}
-                {% assign items = year.items | sort: "date" %}
-                {% assign sorted = sorted | concat: items %}
-            {% endfor %}
-            
-            <ul>
-            {% for release in sorted limit:5 %}
-                <li><a href="{{ release.listen }}" target="_blank">{{ release.title }}{% unless release.artist == "Spencer Tweedy" %} by {{ release.artist }}{% endunless %}</a></li>
-            {% endfor %}
-            </ul>
-            <p><a href="{% link pages/music.html %}">View all &rarr;</a></p>
-        </div>
-        
-        <div>
-            <h5>Upcoming shows</h5>
-            {% assign shows = site.data.shows | sort:"Date" %}
-            {% assign today_date = "now" | date: "%s" %}
-            
-            <ul>
-            {% for show in shows %}
-                {% assign show_date = show["Date"] | date: "%s" %}
-                {% if show_date > today_date %}
-                    <li><a href="{{ show['Link'] }}">{{ show["Location"] }} with {{ show["Artist"] }}</a></li>
-                {% endif %}
-            {% endfor %}
-            </ul>
-            <p><a href="{% link pages/shows.html %}">More info &rarr;</a></p>
-        </div>
-        
-        <div class="lg:sticky lg:top-4">
-            <img src="{% link assets/drums.gif %}" alt="A little animated drummer">
-        </div>
-    </aside>
+{% include_cached sidebar.html %}
     
     <footer class="lg:col-span-2 lg:row-start-4 space-y-4 max-w-[640px] mx-auto">
         <div class="flex *:flex-shrink-0 flex-wrap justify-center gap-2 max-w-[320px] mx-auto">

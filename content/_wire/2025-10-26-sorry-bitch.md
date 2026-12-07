@@ -1,8 +1,6 @@
 ---
 date: 2025-10-26
 slug: sorry-bitch
-highlighted: false
-published: true
 ---
 Depression isn’t a choice but being a sorry son of a bitch sorta is.
 

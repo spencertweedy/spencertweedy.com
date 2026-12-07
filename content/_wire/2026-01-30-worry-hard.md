@@ -1,8 +1,6 @@
 ---
 date: 2026-01-30
 slug: worry-hard
-highlighted: false
-published: true
 ---
 Sometimes I feel like: you don’t work hard, you worry hard.
 

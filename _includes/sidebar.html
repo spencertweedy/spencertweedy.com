@@ -1,0 +1,39 @@
+    <aside class="lg:col-start-2 lg:row-start-3 space-y-8">
+        <div>
+            <h5>Recent releases</h5>
+        
+            {%- assign sorted = "" | split: "" -%}
+            {%- assign years = site.releases | group_by: "year" | sort: "name" | reverse -%}
+            {%- for year in years -%}
+                {%- assign items = year.items | sort: "date" | reverse -%}
+                {%- assign sorted = sorted | concat: items -%}
+            {%- endfor -%}
+            
+            <ul>
+            {%- for release in sorted limit:5 -%}
+                <li><a href="{{ release.listen }}" target="_blank">{{ release.title }}{% unless release.artist == "Spencer Tweedy" %} by {{ release.artist }}{% endunless %}</a></li>
+            {%- endfor -%}
+            </ul>
+            <p><a href="{% link pages/music.html %}">View all &rarr;</a></p>
+        </div>
+        
+        <div>
+            <h5>Upcoming shows</h5>
+            {%- assign shows = site.data.shows | sort:"Date" -%}
+            {%- assign today_date = "now" | date: "%s" -%}
+            
+            <ul>
+            {%- for show in shows -%}
+                {%- assign show_date = show["Date"] | date: "%s" -%}
+                {%- if show_date > today_date -%}
+                    <li><a href="{{ show['Link'] }}">{{ show["Location"] }} with {{ show["Artist"] }}</a></li>
+                {%- endif -%}
+            {%- endfor -%}
+            </ul>
+            <p><a href="{% link pages/shows.html %}">More info &rarr;</a></p>
+        </div>
+        
+        <div class="lg:sticky lg:top-4">
+            <img src="{% link assets/drums.gif %}" alt="A little animated drummer">
+        </div>
+    </aside>

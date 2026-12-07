@@ -16,8 +16,8 @@
 /obs-discount https://store.spencertweedy.com/discount/OBSOFF?redirect=%2Fproducts%2Fobservations-year-two-book
 
 # Redirect subscribe page to Substack (as of 2023-01-02)
+# (/subscribe is now a real page: pages/subscribe.md)
 /observations/subscribe    https://spencertweedy.substack.com
-/subscribe                 https://spencertweedy.substack.com
 /mail                      https://spencertweedy.substack.com
 
 # Rename releases page and permalink

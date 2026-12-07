@@ -107,15 +107,11 @@
 
 @layer components {
 	.gallery {
-		@apply flex flex-row overflow-y-visible overflow-x-scroll items-center snap-x snap-mandatory no-scrollbars -my-8 py-16 px-[5vw] gap-[5vw] md:gap-8 [&>*]:shrink-0 [&>*]:snap-center [&>*]:block [&>*]:rounded [&>*]:shadow-xl [&>*]:max-h-[40vh] sm:[&>*]:max-h-[50vh] [&>*]:max-w-[90%];
+		@apply flex flex-row overflow-y-visible overflow-x-scroll items-center snap-x snap-mandatory no-scrollbars -my-8 py-16 px-4 gap-4 sm:px-8 sm:gap-8 [&>*]:shrink-0 [&>*]:snap-center [&>*]:block [&>*]:rounded [&>*]:shadow-xl [&>*]:max-h-[40vh] sm:[&>*]:max-h-[50vh] [&>*]:max-w-[90%];
 	}
 	
 	.button {
 		@apply inline-block bg-blue-600 py-2 px-4 text-white no-underline transition-all hover:brightness-110;
-	}
-
-	.button-full {
-		@apply button block w-full text-center;
 	}
 
 	.highlight {
@@ -167,21 +163,5 @@
 	
 	.link {
 		@apply underline text-blue-600 dark:text-obs-green decoration-blue-600 dark:decoration-obs-green underline-offset-2 hover:brightness-110;
-	}
-	
-	ul.link-list {
-		@apply space-y-2 ms-[0.3rem] ps-[0.6rem] border-l dark:border-white/25;
-	}
-
-	ul.link-list a {
-		@apply link;
-	}
-
-	.link-list-note {
-		@apply opacity-25 ms-1 font-mono text-xs;
-	}
-
-	.ascii {
-		@apply font-mono text-xs whitespace-pre;
 	}
 }

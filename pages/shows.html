@@ -2,19 +2,18 @@
 title: "Upcoming Shows"
 permalink: "/shows"
 layout: page
-width: constrained
 ---
 
 <p class="text-center text-4xl">🚙💨</p>
 
 <div>
-	{% assign shows = site.data.shows | sort:"Date" %}
-	{% assign today_date = "now" | date: "%s" %}
-	{% for show in shows %}
-		{% assign show_date = show["Date"] | date: "%s" %}
-		{% if show_date > today_date %}
-            {% include show.html %}
-		{% endif %}
-	{% endfor %}
-    <div class="text-center sm:text-start py-4 sm:py-1 transition-all md:rounded-2xl hover:bg-yellow-400 px-[3vw] -mx-[3vw]"><a class="link block hover:text-black hover:decoration-black transition-all" href="{% link pages/shows-archive.html %}">Travel to the past</a></div>
+	{%- assign shows = site.data.shows | sort:"Date" -%}
+	{%- assign today_date = "now" | date: "%s" -%}
+	{%- for show in shows -%}
+		{%- assign show_date = show["Date"] | date: "%s" -%}
+		{%- if show_date > today_date -%}
+            {%- include show.html -%}
+		{%- endif -%}
+	{%- endfor -%}
+    <div class="text-center sm:text-start py-4 sm:py-1 transition-all sm:rounded-2xl hover:bg-yellow-400 px-4 -mx-4"><a class="link block hover:text-black hover:decoration-black transition-all" href="{% link pages/shows-archive.html %}">Travel to the past</a></div>
 </div>

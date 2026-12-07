@@ -4,8 +4,6 @@ slug: neutrinos
 show_title: true
 title: 100 Trillion Neutrinos
 link: https://icecube.wisc.edu/news/press-releases/2017/11/first-look-at-how-earth-stops-high-energy-neutrinos-in-their-tracks/
-highlighted: false
-published: true
 ---
 > Neutrinos are abundant subatomic particles that are famous for passing through anything and everything, only very rarely interacting with matter. About 100 trillion neutrinos pass through your body every second.
 > 

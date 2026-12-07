@@ -2,7 +2,6 @@
 title: Support My Writing
 permalink: "/tip"
 layout: page
-width: constrained
 ---
 
 I started writing on this website when I was twelve.

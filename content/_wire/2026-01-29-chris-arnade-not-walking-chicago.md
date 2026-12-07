@@ -4,8 +4,6 @@ slug: chris-arnade-not-walking-chicago
 show_title: true
 title: Not Walking Chicago
 link: https://open.substack.com/pub/walkingtheworld/p/not-walking-chicago?utm_campaign=post-expanded-share&utm_medium=web
-highlighted: false
-published: true
 ---
 In which Chris Arnade weaves together the history of Chicago as an industrial city, a city of stock brokering and financialization, with real people’s lives in a Northwest Indiana McDonald’s.
 

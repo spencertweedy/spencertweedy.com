@@ -2,7 +2,7 @@
 layout: page
 ---
 
-<div class="space-y-12 md:space-y-16">
+<div class="space-y-12 sm:space-y-16">
     <nav class="text-xs -mt-2" aria-label="Breadcrumb">
         <a href="{% link pages/wire.html %}" class="link">Blog</a>
         {% for crumb in page.crumbs %} / <a href="{{ crumb.url }}" class="link">{{ crumb.label }}</a>{% endfor %}

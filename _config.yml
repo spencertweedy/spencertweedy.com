@@ -10,10 +10,6 @@ collections:
     output: true
     permalink: "/observations/:title/"
     sort_by: datestamp
-  posts:
-    title: Posts
-    output: true
-    layout: post
   releases:
     title: Releases
     output: false
@@ -31,8 +27,6 @@ defaults:
       type: "wire"
     values:
       layout: "page"
-      width: "constrained"
-      social_url: "/social/:year/:month/:day/:slug/"
   - scope:
       path: ''
       type: observations
@@ -40,18 +34,10 @@ defaults:
       layout: obs-post
   - scope:
       path: ''
-      type: posts
-    values:
-      layout: post
-      image: 
-      image_caption: 
-  - scope:
-      path: ''
       type: releases
     values:
       artist: ''
       year: ''
-      color: ''
       listen: ''
       image: ''
       role: ''
@@ -69,11 +55,7 @@ author: Spencer Tweedy
 url: https://spencertweedy.com
 subscribe_url: https://spencertweedy.substack.com # keep this up-to-date with _redirects
 twitter: spencertweedy
-facebook: spencertweedy
-instagram: spencertweedy
-obs_twitter: spencertweedy
 obs_instagram: observationsinc
-# typekit: ejh7rbn
 locale: Chicago
 github_repo: https://github.com/spencertweedy/spencertweedy.com
 markdown: kramdown
@@ -85,6 +67,7 @@ include:
 - _redirects
 exclude:
 - README.md
+- assets/stylesheets/postcss_source
 - netlify.toml
 - postcss.config.js
 - tailwind.config.js

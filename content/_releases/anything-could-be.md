@@ -1,5 +1,6 @@
 ---
 title: "Anything Could Be"
+date: 2026-07-17
 artist: Max Subar
 year: "2026"
 image: /releases/anything-could-be.jpg

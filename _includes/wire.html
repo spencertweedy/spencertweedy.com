@@ -1,9 +1,9 @@
-<div class="space-y-12 md:space-y-16">
+<div class="space-y-12 sm:space-y-16">
     {% assign wire_posts = include.posts | default: site.wire %}
     {% assign posts = wire_posts | group_by_exp: "post", "post.date | date: '%F'" | reverse %}
     {% for day in posts limit: include.limit %}
     <div>
-        {% unless include.hide_dates %}<h3 class="mt-0 mb-4 font-bold"><a href="/wire/{{ day.name | date: '%Y/%m/%d' }}/">{{ day.name | date: "%a, %e %b %Y" }}</a></h3>{% endunless %}
+        {% unless include.hide_dates %}<h3 class="mt-0 mb-4 font-bold"><a href="{{ day.name | wire_archive_url }}">{{ day.name | date: "%a, %e %b %Y" }}</a></h3>{% endunless %}
 
         {% for post in day.items reversed %}
             <article id="{{ post.slug }}" class="space-y-4 break-inside-avoid {% unless forloop.first %}mt-6 pt-6 border-t-2 border-dotted border-black/20 dark:border-white/10{% endunless %}">
@@ -11,7 +11,7 @@
                 
                 {% if post.link %}<div class="text-xs italic"><span class="opacity-60">Link:</span> <a href="{{ post.link }}" class="link">{{ post.link | split: "//" | last | split: "/" | first | remove_first: "www." }}</a></div>{% endif %}
                 
-                {{ post.content | markdownify }}
+                {{ post.content }}
 
                 {% if include.post_links %}<p><a href="{{ post.url }}" class="link text-xs">Link to this post <span class="">⚓︎</span></a></p>{% endif %}
 
@@ -25,7 +25,7 @@
             </article>
         {% endfor %}
         
-        {% unless include.hide_dates or include.hide_day_links %}<p class="mt-4"><a href="/wire/{{ day.name | date: '%Y/%m/%d' }}/" class="link text-xs">Link to this day <span class="">⚓︎</span></a></p>{% endunless %}
+        {% unless include.hide_dates or include.hide_day_links %}<p class="mt-4"><a href="{{ day.name | wire_archive_url }}" class="link text-xs">Link to this day <span class="">⚓︎</span></a></p>{% endunless %}
     </div>
     {% endfor %}
 

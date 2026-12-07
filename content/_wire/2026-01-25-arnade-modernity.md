@@ -4,8 +4,6 @@ slug: arnade-modernity
 show_title: true
 title: "Chris Arnade: Modern life is good, actually"
 link: https://open.substack.com/pub/walkingtheworld/p/modern-life-is-good-actually?utm_campaign=post-expanded-share&utm_medium=web
-highlighted: false
-published: true
 ---
 We could quibble with any individual point or stat in Chris's essay, but this rings true to me:
 

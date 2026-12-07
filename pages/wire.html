@@ -2,11 +2,10 @@
 layout: page
 title: "Blog"
 permalink: "/wire"
-width: constrained
 ---
 
 {% assign wire_years = site.wire | group_by_exp: "post", "post.date | date: '%Y'" | reverse %}
-<p class="text-xs mb-12 md:mb-16">Archive: {% for year in wire_years %}<a href="/wire/{{ year.name }}/" class="link">{{ year.name }}</a>{% unless forloop.last %} &middot; {% endunless %}{% endfor %} &middot; <a href="{% link pages/observations/index.html %}" class="link">Earlier</a></p>
+<p class="text-xs mb-12 sm:mb-16">Archive: {% for year in wire_years %}<a href="{{ year.name | wire_archive_url: "year" }}" class="link">{{ year.name }}</a>{% unless forloop.last %} &middot; {% endunless %}{% endfor %} &middot; <a href="{% link pages/observations/index.html %}" class="link">Earlier</a></p>
 
 {% include wire.html %}
 

@@ -1,8 +1,6 @@
 ---
 date: 2026-01-02
 slug: one-argument
-highlighted: false
-published: true
 ---
 On the bow of a sinking ship, a [delusional captain](https://www.nytimes.com/2025/12/28/magazine/thomas-goldstein-supreme-court-gambling.html) shares a nugget of wisdom:
 
