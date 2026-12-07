@@ -38,7 +38,7 @@
             <ul>
             {%- assign blogroll = site.data.blogroll | sort_natural: "name" -%}
             {%- for blog in blogroll -%}
-                <li><a href="{{ blog.url }}">{{ blog.name }}</a></li>
+                <li><a href="{{ blog.url }}" target="_blank">{{ blog.name }}</a></li>
             {%- endfor -%}
             </ul>
         </div>
