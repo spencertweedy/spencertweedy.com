@@ -10,10 +10,14 @@
 # resizing when the output file already exists in _site, which Netlify
 # otherwise starts empty every time. Filenames include a hash of the source
 # image and settings, so a cached image can't go stale.
+#
+# Also keep .jekyll-cache, Jekyll's own disk cache (Jekyll::Cache): converted
+# Markdown, keyed by content, plus Picture Tag's per-image data. Jekyll clears
+# it whenever _config.yml changes, so it can't serve stale output either.
 [[plugins]]
 	package = "netlify-plugin-cache"
 	[plugins.inputs]
-		paths = ["_site/assets/images"]
+		paths = ["_site/assets/images", ".jekyll-cache"]
 
 # Markdown mirror for BonBon (see _plugins/markdown_mirror.rb)
 [[headers]]
