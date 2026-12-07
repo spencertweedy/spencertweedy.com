@@ -1,8 +1,6 @@
 ---
 date: 2025-11-03
 slug: gathering-mode
-highlighted: false
-published: true
 ---
 [Eleanor Friedberger](https://open.substack.com/pub/chanceops/p/new-research-eleanor-friedberger?r=62534&utm_campaign=post&utm_medium=web&showWelcomeOnShare=false):
 

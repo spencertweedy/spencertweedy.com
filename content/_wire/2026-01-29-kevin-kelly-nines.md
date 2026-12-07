@@ -1,8 +1,6 @@
 ---
 date: 2026-01-29
 slug: kevin-kelly-nines
-highlighted: false
-published: true
 ---
 [Kevin Kelly](https://open.substack.com/pub/kevinkelly/p/the-march-of-nines?utm_campaign=post-expanded-share&utm_medium=web):
 

@@ -3,8 +3,6 @@ date: 2026-01-29
 slug: endurance-art
 show_title: true
 title: Relationships are an endurance art
-highlighted: false
-published: true
 ---
 To state the obvious: relationships are an endurance activity. (I wanna say “sport” but they’re not a sport. More like an art.)
 

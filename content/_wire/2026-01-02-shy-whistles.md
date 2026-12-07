@@ -1,8 +1,6 @@
 ---
 date: 2026-01-02
 slug: shy-whistles
-highlighted: false
-published: true
 ---
 Caro Arnim on courtship with her husband, physicist [Ted Taylor](https://en.wikipedia.org/wiki/Ted_Taylor_\(physicist\)):
 

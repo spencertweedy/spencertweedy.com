@@ -4,8 +4,6 @@ slug: russia-nato
 show_title: true
 title: We Used to Talk About Russia Joining NATO
 link: https://en.wikipedia.org/wiki/Russia–NATO_relations#Possible_Russian_membership_of_NATO
-highlighted: false
-published: true
 ---
 > In December 1991, Boris Yeltsin, President of Russia, sent a letter to NATO asking it to consider accepting Russia as a member of the alliance sometime in the future …
 > 

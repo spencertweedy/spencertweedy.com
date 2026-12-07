@@ -1,8 +1,6 @@
 ---
 date: 2026-01-25
 slug: neighbor-jack
-highlighted: false
-published: true
 ---
 Around this time of year I think of a neighbor my family had when I was growing up: Jack, a round old man, kind of shaped like a jack-o’-lantern, with just as many teeth. He sat on the stoop of his ’20s brick bungalow, in a blue button-down and suspenders, scowling at kids by default (resting scowl face). The bush in front of his house was home to a family of raccoons. The raccoons came and went from the premises and tended to them more than Jack did.
 

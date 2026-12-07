@@ -1,8 +1,6 @@
 ---
 date: 2025-12-30
 slug: shift-happens
-highlighted: false
-published: true
 ---
 I'm in awe of the vintage devices in [Marcin Wichary’s newsletter](https://newsletter.shifthappens.site/archive/new-in-the-collection-pt-5-new-hermes-nhi-810/).
 

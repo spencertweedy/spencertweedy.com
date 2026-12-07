@@ -1,8 +1,6 @@
 ---
 date: 2025-10-29
 slug: uniqlo-service
-highlighted: false
-published: true
 ---
 [Rob Walker](https://open.substack.com/pub/robwalker/p/critical-value?r=62534&utm_campaign=post&utm_medium=web&showWelcomeOnShare=false):
 

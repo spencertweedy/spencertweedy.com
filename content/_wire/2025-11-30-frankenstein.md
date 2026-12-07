@@ -1,8 +1,6 @@
 ---
 date: 2025-11-29
 slug: frankenstein
-highlighted: false
-published: true
 ---
 Del Toro’s _Frankenstein_:
 

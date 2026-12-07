@@ -1,8 +1,6 @@
 ---
 date: 2025-10-26
 slug: todo-upside-down
-highlighted: false
-published: true
 ---
 I realized my to-do list was upside-down.
 

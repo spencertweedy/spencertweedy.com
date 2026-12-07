@@ -1,8 +1,6 @@
 ---
 date: 2025-12-14
 slug: cleaning-working
-highlighted: false
-published: true
 ---
 "I'll feel good if I clean the house." But then you won't feel good because you didn't work on your creative stuff.
 

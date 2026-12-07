@@ -4,6 +4,4 @@ slug: hallie-stamps
 show_title: true
 title: Hallie Bateman bought some stamps
 link: https://open.substack.com/pub/halmail/p/i-bought-some-stamps?r=62534&utm_medium=ios
-highlighted: false
-published: true
 ---
