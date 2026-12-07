@@ -67,6 +67,7 @@ include:
 - _redirects
 exclude:
 - README.md
+- assets/stylesheets/postcss_source
 - netlify.toml
 - postcss.config.js
 - tailwind.config.js
