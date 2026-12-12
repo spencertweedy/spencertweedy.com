@@ -2,7 +2,7 @@
   "devDependencies": {
     "autoprefixer": "^10.4.19",
     "concurrently": "^7.6.0",
-    "cssnano": "^5.1.14",
+    "cssnano": "^10.1.1",
     "netlify-plugin-cache": "^1.0.3",
     "postcss": "^8.4.40",
     "postcss-cli": "^10.1.0",
