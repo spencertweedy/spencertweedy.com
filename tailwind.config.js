@@ -5,6 +5,7 @@ module.exports = {
     './content/**/*.{html,md}',
     './pages/**/*.{html,md}', // one level deep
   ],
+  safelist: ['footnotes'],
   theme: {
     extend: {
       fontFamily: {
