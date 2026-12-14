@@ -87,9 +87,11 @@
     </header>
     
     <section class="lg:col-start-2 lg:row-start-2 space-y-4 -mt-8">
-        <a href="{% link pages/about.md %}"><img class="border-standard dark:border-white mx-auto" src="{% link _uploads/colbert.gif %}" alt="Spencer performs on The Late Show with Stephen Colbert"></a>
+        {% if page.url == "/" %}
+            <a href="{% link pages/about.md %}"><img class="border-standard dark:border-white mx-auto" src="{% link _uploads/colbert.gif %}" alt="Spencer performs on The Late Show with Stephen Colbert"></a>
         
-        <p class="italic text-center">Welcome to my internet apartment.</p>
+            <p class="italic text-center">Welcome to my internet apartment.</p>
+        {% endif %}
         
         <div class="border-standard bg-sky-300 dark:bg-sky-600 p-2 text-xs text-center"><a href="/sponsor" class="underline decoration-dotted decoration-1 underline-offset-4 hover:brightness-110">This space for sale</a></div>
     </section>
