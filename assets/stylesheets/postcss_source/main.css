@@ -121,6 +121,10 @@
 	.highlight a {
 		@apply text-black decoration-black;
 	}
+	
+	.footnotes {
+		@apply text-sm opacity-40;
+	}
 }
 
 @layer utilities {
