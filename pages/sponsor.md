@@ -4,7 +4,7 @@ permalink: "/sponsor"
 layout: page
 ---
 
-Beginning in January 2027, I’ll be offering weekly sponsorships for my blog and newsletter.
+I’m considering offering weekly sponsorships for my blog and newsletter.
 
 What you get:
 
@@ -14,12 +14,12 @@ What you get:
 
 There is only **one sponsor** per week.
 
-Approximate readership:
+Approximate readership (as of November 2026):
 
 * 9,000 email subscribers
 * Open rate: 51%
 * 2,700 unique web visitors per month
 
-Introductory price (until March 2027): $300
+Introductory price: $300/week
 
 To schedule a sponsorship, [email me](mailto:me@spencertweedy.com?subject=Blog%20Sponsorship).
