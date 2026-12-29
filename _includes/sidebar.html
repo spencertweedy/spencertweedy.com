@@ -1,15 +1,4 @@
-    <aside class="lg:col-start-2 lg:row-start-3 space-y-8">
-        <div>
-            <h5>Links</h5>
-            
-            <ul>
-                <li><a href="{% link pages/now.md %}">Now page</a></li>
-                <li><a href="https://www.instagram.com/spencertweedy" target="_blank">My Instagram</a></li>
-                <li><a href="https://caseoats.com/" target="_blank">Case Oats</a></li>
-                <li><a href="{% link pages/contact.md %}">Contact me</a></li>
-            </ul>
-        </div>
-        
+    <aside class="lg:col-start-2 lg:row-start-3 space-y-8">        
         <div>
             <h5>Upcoming shows</h5>
             {%- assign shows = site.data.shows | sort:"Date" -%}
@@ -51,6 +40,17 @@
             {%- for blog in blogroll -%}
                 <li><a href="{{ blog.url }}" target="_blank">{{ blog.name }}</a></li>
             {%- endfor -%}
+            </ul>
+        </div>
+        
+        <div>
+            <h5>More links</h5>
+            
+            <ul>
+                <li><a href="{% link pages/now.md %}">Now page</a></li>
+                <li><a href="https://www.instagram.com/spencertweedy" target="_blank">My Instagram</a></li>
+                <li><a href="https://caseoats.com/" target="_blank">Case Oats</a></li>
+                <li><a href="{% link pages/contact.md %}">Contact me</a></li>
             </ul>
         </div>
 
