@@ -1,5 +1,16 @@
     <aside class="lg:col-start-2 lg:row-start-3 space-y-8">
         <div>
+            <h5>Links</h5>
+            
+            <ul>
+                <li><a href="{% link pages/now.md %}">Now page</a></li>
+                <li><a href="https://www.instagram.com/spencertweedy" target="_blank">My Instagram</a></li>
+                <li><a href="https://caseoats.com/" target="_blank">Case Oats</a></li>
+                <li><a href="{% link pages/contact.md %}">Contact me</a></li>
+            </ul>
+        </div>
+        
+        <div>
             <h5>Recent releases</h5>
         
             {%- assign sorted = "" | split: "" -%}
