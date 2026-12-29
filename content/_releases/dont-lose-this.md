@@ -8,5 +8,6 @@ listen: http://hyperurl.co/ncm6eq
 image: "/releases/dont_lose_this.jpg"
 role: Drums
 type: LP
+featured: true
 ---
 

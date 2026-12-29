@@ -9,5 +9,6 @@ image: "/releases/sukierae.jpg"
 role: Drums
 with_dad: true
 type: LP
+featured: true
 ---
 
