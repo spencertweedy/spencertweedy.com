@@ -4,7 +4,17 @@ permalink: "/about"
 layout: page
 ---
 
-I’m a drummer and a writer in Chicago. Some people call me Spoon. I love to [record]({% link pages/music.html %}) and [tour]({% link pages/shows.html %}).
+I play drums / produce records / and write [songs]({% link pages/music.html %}).
+
+And I write online on this blog.
+
+I live in Chicago with [Casey](https://caseoats.com/).
+
+And I go on [tour]({% link pages/shows.html %}).
+
+You can [contact me]({% link pages/contact.md %}).
+
+Thank you!
 
 ### Featured albums
 
@@ -12,81 +22,49 @@ I’m a drummer and a writer in Chicago. Some people call me Spoon. I love to [r
 
 [View all &rarr;]({% link pages/music.html %})
 
-### Links
-
-- [Now page]({% link pages/now.md %})
-- [My Instagram](https://www.instagram.com/spencertweedy)
-- [Case Oats](https://caseoats.com/), Casey’s band
-- [Contact me]({% link pages/contact.md %})
-
 ### Projects
 
 - [Manual Play](https://manualplay.com), a music feed reader/player
-- [Avrom Farm Party](https://avromfarmparty.com), an annual music and food festival
-- [Mirror Sound](https://store.spencertweedy.com/products/mirror-sound-hardcover-book), a book about self-recorded music
-- [The Pocket](https://pocketchicago.com/), a recording studio in Chicago
+- [Avrom Farm Party](https://avromfarmparty.com), an annual music and food festival I cofounded
+- [Mirror Sound](https://store.spencertweedy.com/products/mirror-sound-hardcover-book), a book about self-recorded music I co-created
+- [The Pocket](https://pocketchicago.com/), a recording studio in Chicago I co-manage
 - [Observations]({% link pages/observations/index.html %}), a now-defunct daily list blog and [two chapbooks](https://store.spencertweedy.com/collections/all)
-
-### Hare-Brained Schemes and Failed Experiments
-
-**Spoon’s General Store.** In 2022 I ran an experiment in online… retailing? Some remnants of my great-grandfather’s, great-uncles’, and grandfather’s DNA are in me, calling me to try to curate and sell cool things. (They ran a department store in downtown Chicago in the mid-twentieth century.) In this case, “cool things” was a line of custom hats, t-shirts, photographic prints, and honey made by Chicago bees, centered on the theme “Plant Something.” It was a fun creative project, but I lacked the will and skill to market it effectively enough, so I shut it down. The coolest part was that 500 people signed up for the store’s mailing list when I teased it on Instagram.
-
-**Chicago Service Relief.** During lockdown, I was overwhelmed by the amount of fundraisers for bars and restaurants and their staff. I thought we might be less overwhelmed, and more likely to actually donate, if there were a directory of fundraisers. I compiled [Chicago Service Relief](https://chicagoservicerelief.com/) and open-sourced the code. A few people in other cities adapted it for their own communities.
-
-**Fjord Audio.** In 2018, I started an audio products company that made cotton-covered microphone cables (in collaboration with Conway Electric), and ran a successful [Kickstarter campaign](https://www.kickstarter.com/projects/spencertweedy/fjord-xlr-classic-microphone-cables). The [promo video](https://youtu.be/cpdUxP-FnNs?si=mZvrXYjqqS52u6YL) featured my grandpa Peter. I delivered all the purchased cables, but didn’t have the will to market it much beyond that (selling fancy cables felt like selling sugar water—just not something anyone really needs), so I shut it down. But there’s still at least one audio electronics project I’d love to work on.
-
-**Buck Tees.** In high school, I started a graphic tee company with a classmate. We sold about a hundred shirts to friends and people online, and then lost steam.
-
-**Freelance web design.** Very occasionally, once every blue moon or whatever’s less frequent than that, I’ve done web design and development for friends’ nonprofits, their record labels, or (once upon a time) the Pixel Union Tumblr theme market.
-
-**Macatron.** When I was a tiny child I tried to distribute Mac “apps” under the name Macatron. They weren’t really apps; they were packaged scripts that would do little things like turn off translucency for the menubar or whatever else was available in the OS.
 
 ### A timeline, why not?
 
-* 1995: born in Chicago
-* 1998: somebody plops me on a drum kit in the basement of Lounge Ax
+* 1995: get born
 * 2000: Lounge Ax closes :(
-* 2001: Dad sends a child-sized drum kit home from the road
-* 2002: treated for Kawasaki Disease with strangers’ plasma
-* 2002: The Blisters’ first show, at Second City
-* 2004: Heather Whinna buys spencertweedy.com for me
-* 2004: Dad and I record The Raccoonists’ debut EP, direct to CD-R
-* 2005: first recording in a studio, “Crack a Smile” (Jandek cover)
+* 2002: play my first show, with The Blisters, at Second City; we know one song—“Heavy Metal Drummer”—and play it again as an encore
+* 2002: diagnosed with Kawasaki Disease; treated with strangers’ plasma
+* 2004: spencertweedy.com is registered by Heather Whinna for me to use when I grow up
+* 2004: my first recording experience—direct to CD with Dad, as The Raccoonists
 * 2007: start blogging
 * 2009: start self-recording
-* 2009: Bar Mitzvah’d
-* 2009: sit in on “The Late Greats” during Wilco’s set opening for Neil Young at Madison Square Garden
-* 2011: first published essay, in Rookie Mag
-* 2011: self-published *Square Eye*, a photo book
-* 2011: make a music video for “The Whole Love”
-* 2012: my first single, uploaded to Tumblr/SoundCloud
-* 2012: my first recording session at The Loft
-* 2013: The Blisters’ first LP and our first tour (four days)
-* 2013: *One True Vine* by Mavis Staples is released
-* 2014: *Sukierae* is released
-* 2014: graduate from Chicago Public Schools; the Tweedy band starts tour two days later
-* 2015: *Don’t Lose This* by Pops Staples is released
-* 2015: enroll at Lawrence University
-* 2016: self-release my first EP
-* 2018: meet Casey Walker, whom I’ll marry in 2026
-* 2018: co-found Avrom Farm Party, an annual music and food festival
-* 2018: run a Kickstarter campaign for Fjord Audio
-* 2018: start Observations
-* 2018: graduate from Lawrence University with a BA in Philosophy
-* 2019: self-publish *Observations: Year One*
-* 2020: co-create *Mirror Sound*, a book about musicians who self-record, published by Prestel
+* 2009: become Bar Mitzvah
+* 2011: write for Rookie Mag, Tavi Gevinson’s late-great internet publication
+* 2013: record *Sukierae* and *One True Vine* with my dad and Mavis Staples, respectively
+* 2014: first tour with my dad, two days after high school graduation
+* 2016: self-release first EP
+* 2018: meet Casey
+* 2018: co-found Avrom Farm Party
+* 2018: graduate from Lawrence University with a philosophy degree (practical!)
+* 2020: co-create *Mirror Sound*, a book about musicians who self-record
 * 2020: Mom starts The Tweedy Show
-* 2020: Jason Ashworth and I start building The Pocket recording studio
-* 2021: my first (real) van tour, with Finom
-* 2023: *drumprints vol. 1* is released under Creative Commons license
-* 2023: stop publishing Observations and restart a newsletter
-* 2024: *Tigers Blood* by Waxahatchee was released and nominated for a Grammy
-* 2024: self-publish *Observations: Year Two*
-* 2025: The Pocket opens its doors
-* 2025: Casey’s band, Case Oats, signs to Merge Records, and *Last Missouri Exit* is released
-* 2025: *Twilight Override* is released
-* 2026: Casey and I get married
+* 2020: build a recording studio with Jason Ashworth, The Pocket
+* 2024: *Tigers Blood* is nominated for a Grammy
+* 2025: Case Oats signs with Merge Records
+* 2026: marry Casey
+
+### Other Hare-Brained Schemes and Experiments
+
+- **drumprints** is a series of [drum samples]({% link pages/drumprints.html %}) released for free for use under the Creative Commons CC-BY license.
+- **Spoon's General Store** (2022), an online store of artists’ goods. Some remnant of my grandfather’s (and great-grandfather’s and great-uncles’) DNA is in me, calling me to experiment in curated retail… (They ran department stores in Chicago in the twentieth century.) I didn’t succeed in getting Spoon’s General Store past one season, but I learned a lot by working on it.
+- **Chicago Service Relief** was a [directory](https://chicagoservicerelief.com/) of online fundraisers for bars and restaurants and their staff that I compiled during the COVID pandemic, to help people navigate them and hopefully donate more. I made the code open source, and some people in other cities adapted it for their own communities.
+- **Fjord Audio.** In 2018, I ran a successful [Kickstarter campaign](https://www.kickstarter.com/projects/spencertweedy/fjord-xlr-classic-microphone-cables) to make cotton-covered microphone cables in collaboration with [Conway Electric](https://conwaygoods.com/). I produced the original run of 500 cables and made a [campaign video](https://youtu.be/cpdUxP-FnNs?si=mZvrXYjqqS52u6YL) with my grandpa Peter, and left it at that. As cool as the cables were, I could never get over the feeling that I was selling something people didn’t truly need. But there’s still at least one audio electronics project I’d love to work on.
+- **Buck Tees.** In high school, my friend Alex and I ran a graphic t-shirt company. We sold about a hundred shirts with his designs.
+- **Freelance web design.** Once in a while, I design and develop websites for my friends’ nonprofits or record labels. My first paying job in high school was with Pixel Union, a Tumblr theme market.
+- **Macatron.** When I was a tiny child I tried to distribute Mac “apps” under the name Macatron. They weren’t really apps; they were packaged scripts that would do little things like turn off translucency for the menubar. I love Macs, what can I say.
 
 ***
 
-You made it all the way down here. Hi!
+You made it all the way down here. Thanks for visiting!
