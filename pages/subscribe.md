@@ -4,6 +4,6 @@ permalink: "/subscribe"
 title: Subscribe
 ---
 
-You can subscribe to my posts [via Substack](https://spencertweedy.substack.com).
+You can subscribe to my email newsletter [via Substack](https://spencertweedy.substack.com).
 
-Or [via good old RSS]({% link feed.xml %}) (feed link).
+And to my blog [via good old RSS]({% link feed.xml %}) (feed link).
