@@ -11,6 +11,22 @@
         </div>
         
         <div>
+            <h5>Upcoming shows</h5>
+            {%- assign shows = site.data.shows | sort:"Date" -%}
+            {%- assign today_date = "now" | date: "%s" -%}
+            
+            <ul>
+            {%- for show in shows -%}
+                {%- assign show_date = show["Date"] | date: "%s" -%}
+                {%- if show_date > today_date -%}
+                    <li><a href="{{ show['Link'] }}">{{ show["Location"] }} with {{ show["Artist"] }}</a></li>
+                {%- endif -%}
+            {%- endfor -%}
+            </ul>
+            <p><a href="{% link pages/shows.html %}">More info &rarr;</a></p>
+        </div>
+        
+        <div>
             <h5>Recent releases</h5>
         
             {%- assign sorted = "" | split: "" -%}
@@ -26,22 +42,6 @@
             {%- endfor -%}
             </ul>
             <p><a href="{% link pages/music.html %}">View all &rarr;</a></p>
-        </div>
-        
-        <div>
-            <h5>Upcoming shows</h5>
-            {%- assign shows = site.data.shows | sort:"Date" -%}
-            {%- assign today_date = "now" | date: "%s" -%}
-            
-            <ul>
-            {%- for show in shows -%}
-                {%- assign show_date = show["Date"] | date: "%s" -%}
-                {%- if show_date > today_date -%}
-                    <li><a href="{{ show['Link'] }}">{{ show["Location"] }} with {{ show["Artist"] }}</a></li>
-                {%- endif -%}
-            {%- endfor -%}
-            </ul>
-            <p><a href="{% link pages/shows.html %}">More info &rarr;</a></p>
         </div>
 
         <div>
