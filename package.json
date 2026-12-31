@@ -14,6 +14,7 @@
     "postcss:dev": "postcss assets/stylesheets/postcss_source/main.css --output assets/stylesheets/postcss_dist/main.css --watch",
     "postcss:build": "NODE_ENV=production postcss assets/stylesheets/postcss_source/main.css --output assets/stylesheets/postcss_dist/main.css",
     "dev": "concurrently --kill-others \"npm run jekyll:dev\" \"npm run postcss:dev\"",
-    "build": "npm run postcss:build && npm run jekyll:build"
+    "build": "npm run postcss:build && npm run jekyll:build",
+    "story": "bundle exec ruby _scripts/story.rb"
   }
 }

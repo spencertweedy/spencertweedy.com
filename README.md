@@ -20,6 +20,15 @@ As of December 2026, my website is compatible with Dave Winer's Markdown browser
 
 I use self-hosted [Plausible](https://plausible.io) to log anonymous, basic traffic data and no third party can access it.
 
+## Instagram Stories
+
+`npm run story` turns the latest post into 1080 × 1920 story images, saved in '\_stories' (which Git and Jekyll ignore). It needs Chrome.
+
+- `npm run story -- biofeedback` picks the post whose filename contains "biofeedback".
+- `npm run story -- biofeedback --max 5` allows up to five slides. The default is three; longer posts end with "Continued on the blog."
+
+On a Mac, it also opens the folder and copies the post's URL for the link sticker. The design is in '\_scripts/story.html'.
+
 ## Copyright/license
 
 I reserve all rights to the site and its contents. But the way its built is as free as the wind.
