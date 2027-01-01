@@ -1,0 +1,137 @@
+---
+layout: null
+permalink: "/story"
+---
+<!doctype html>
+<html lang="en-US">
+<head>
+	<meta charset="utf-8">
+	<title>Story Maker</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+	<meta name="robots" content="noindex">
+	<meta name="color-scheme" content="light dark">
+	<link rel="icon" type="image/png" href="{% link assets/favicons/favicon.png %}">
+	<link rel="apple-touch-icon" sizes="180x180" href="{% link assets/favicons/apple-icon.png %}">
+	<link rel="stylesheet" href="{% link assets/story/story.css %}?{{ site.time | date: '%s' }}">
+	<style>
+		:root { --page: #fff; --ink: #000; --line: #0004; }
+		@media (prefers-color-scheme: dark) { :root { --page: #18181b; --ink: #fff; --line: #fff5; } }
+		body { margin: 0; height: 100vh; height: 100dvh; display: flex; flex-direction: column; background: var(--page); color: var(--ink); font: 17px/1.4 Helvetica, Arial, sans-serif; overflow-x: hidden; }
+		button, select { font: inherit; color: inherit; border-radius: 0; min-height: 48px; }
+		:focus-visible { outline: 3px solid #3d7ff2; outline-offset: 2px; }
+
+		.controls { padding: calc(16px + env(safe-area-inset-top)) 16px 0; }
+		select { width: 100%; padding: 0 12px; background: var(--page); border: 2px dotted var(--ink); text-overflow: ellipsis; }
+
+		#slides { flex: 1; min-height: 0; display: flex; gap: 12px; padding: 16px; overflow-x: auto; scroll-snap-type: x mandatory; }
+		#slides img { height: 100%; aspect-ratio: 9 / 16; flex: none; scroll-snap-align: center; outline: 1px solid var(--line); }
+		#slides img:first-child { margin-left: auto; }
+		#slides img:last-child { margin-right: auto; }
+
+		#status { margin: 0; padding: 0 16px; min-height: 48px; display: flex; align-items: center; justify-content: center; gap: 12px; text-align: center; }
+		#status button { background: none; border: 0; padding: 0 8px; text-decoration: underline; text-underline-offset: 2px; }
+
+		.actions { display: flex; gap: 12px; padding: 0 16px calc(16px + env(safe-area-inset-bottom)); }
+		.actions button { flex: 1; border: 2px dotted var(--ink); background: none; }
+		.actions #share { background: #facc15; color: #000; border-color: #000; font-weight: bold; }
+		.actions button:disabled { opacity: .4; }
+		[hidden] { display: none !important; }
+	</style>
+</head>
+<body>
+	<div class="controls"><select id="post" aria-label="Post" disabled><option>Loading posts…</option></select></div>
+	<main id="slides"></main>
+	<p id="status"><span id="message" role="status"></span><button id="whole" hidden></button></p>
+	<div class="actions">
+		<button id="share" disabled>Share images</button>
+		<button id="copy" disabled>Copy link</button>
+	</div>
+
+	<script src="{% link assets/story/story.js %}?{{ site.time | date: '%s' }}"></script>
+	<script>
+		const $ = id => document.getElementById(id);
+		const MAX = 3;
+		let blog, post, files = [], urls = [], whole = false, job = 0;
+
+		// Images are made ahead of time: iOS only opens the share sheet
+		// straight from a tap, not after waiting on something.
+		async function show() {
+			const mine = ++job;
+			post = blog.posts[$('post').value];
+			files = [];
+			$('share').disabled = true;
+			$('copy').disabled = false;
+			$('whole').hidden = true;
+			$('message').textContent = 'Making images…';
+			try {
+				const { slides, cut } = await makeStory({ site: blog.site, host: blog.host, ...post }, { max: whole ? Infinity : MAX });
+				if (mine !== job) return; // another post was picked meanwhile
+				const name = post.url.split('/').filter(Boolean).pop();
+				files = slides.map((blob, i) => new File([blob], `${decodeURIComponent(name)}-${i + 1}.png`, { type: 'image/png' }));
+				urls.forEach(URL.revokeObjectURL);
+				urls = files.map(file => URL.createObjectURL(file));
+				$('slides').replaceChildren(...urls.map((url, i) => {
+					const img = new Image();
+					img.src = url;
+					img.alt = `Slide ${i + 1} of ${urls.length}`;
+					return img;
+				}));
+				$('slides').scrollLeft = 0;
+				$('message').textContent = `${files.length} slide${files.length === 1 ? '' : 's'}${cut ? ', cut short' : ''}`;
+				$('whole').hidden = !cut && !whole;
+				$('whole').textContent = whole ? `Limit to ${MAX}` : 'Use whole post';
+				$('share').textContent = files.length === 1 ? 'Share image' : 'Share images';
+				$('share').disabled = false;
+			} catch (error) {
+				if (mine !== job) return;
+				$('slides').replaceChildren();
+				$('message').textContent = `${error.message}.`;
+			}
+		}
+
+		$('post').onchange = () => { whole = false; show(); };
+		$('whole').onclick = () => { whole = !whole; show(); };
+
+		$('share').onclick = async () => {
+			if (navigator.canShare?.({ files })) {
+				try {
+					await navigator.share({ files });
+				} catch (error) {
+					if (error.name !== 'AbortError') $('message').textContent = 'Sharing failed. Press and hold an image to save it.';
+				}
+				return;
+			}
+			files.forEach((file, i) => {
+				const a = document.createElement('a');
+				a.href = urls[i];
+				a.download = file.name;
+				a.click();
+			});
+		};
+
+		$('copy').onclick = async () => {
+			try {
+				await navigator.clipboard.writeText(post.url);
+				$('copy').textContent = 'Copied';
+				setTimeout(() => $('copy').textContent = 'Copy link', 1500);
+			} catch {
+				prompt('Copy this link:', post.url);
+			}
+		};
+
+		(async () => {
+			try {
+				const response = await fetch('/story.json', { cache: 'no-cache' });
+				if (!response.ok) throw new Error();
+				blog = await response.json();
+			} catch {
+				$('message').textContent = 'Could not load posts. Reload to try again.';
+				return;
+			}
+			$('post').replaceChildren(...blog.posts.map((p, i) => new Option(`${p.day}: ${p.label}`, i)));
+			$('post').disabled = false;
+			show();
+		})();
+	</script>
+</body>
+</html>

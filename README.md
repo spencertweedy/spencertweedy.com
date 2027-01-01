@@ -27,7 +27,9 @@ I use self-hosted [Plausible](https://plausible.io) to log anonymous, basic traf
 - `npm run story -- biofeedback` picks the post whose filename contains "biofeedback".
 - `npm run story -- biofeedback --max 5` allows up to five slides. The default is three; longer posts end with "Continued on the blog."
 
-On a Mac, it also opens the folder and copies the post's URL for the link sticker. The design is in '\_scripts/story.html'.
+On a Mac, it also opens the folder and copies the post's URL for the link sticker.
+
+On a phone, [/story](https://spencertweedy.com/story) does the same thing in the browser, with a share button. Both use the code in 'assets/story', where the design lives.
 
 ## Copyright/license
 

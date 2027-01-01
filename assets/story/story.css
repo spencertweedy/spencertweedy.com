@@ -1,0 +1,30 @@
+/* Layout for Instagram story slides. story.js lays posts out with these styles,
+   then paints the result onto a canvas. Sizes and spacing live here; the masthead,
+   rules, bullets, underlines, rounded corners, and colors live in paint(). */
+
+.slide, .slide * { box-sizing: border-box; margin: 0; padding: 0; }
+.slide { background: #fff; color: #000; font-family: Helvetica, Arial, sans-serif; text-align: left; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+
+/* Instagram's own interface covers roughly the top 250px and bottom 340px. */
+.slide { width: 1080px; height: 1920px; padding: 250px 84px 340px; display: flex; flex-direction: column; overflow: hidden; }
+
+.slide header { flex: none; display: flex; justify-content: center; align-items: center; gap: 20px; height: 124px; font-size: 44px; }
+.slide header i { width: 72px; height: 72px; position: relative; top: -5px; }
+.slide time { flex: none; margin-top: 52px; font-size: 34px; font-weight: bold; }
+.slide footer { flex: none; display: flex; justify-content: space-between; margin-top: 32px; font-size: 34px; }
+
+.slide .text { flex: 1; min-height: 0; margin-top: 28px; line-height: 1.42; overflow-wrap: break-word; }
+.slide .text > * + * { margin-top: .75em; }
+.slide .text > .item + .item { margin-top: .3em; }
+.slide h2, .slide h3, .slide h4, .slide h5, .slide h6 { font-size: 1.25em; line-height: 1.2; text-wrap: balance; }
+.slide .source { font-size: .7em; font-style: italic; }
+.slide blockquote { border-left: 5px solid; padding-left: .8em; }
+.slide blockquote > * + * { margin-top: .75em; }
+.slide ul, .slide ol { list-style: none; }
+.slide ul { margin-left: 1em; }
+.slide ol { margin-left: 1.3em; }
+.slide hr { width: 25%; border: 0; height: 5px; }
+.slide img { display: block; max-width: 100%; max-height: 760px; margin: 0 auto; }
+.slide figcaption { margin-top: 16px; font-size: 30px; text-align: center; }
+.slide pre { white-space: pre-wrap; font-size: .8em; }
+.slide .more { font-weight: bold; }
