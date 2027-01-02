@@ -28,6 +28,7 @@ Thank you!
 - [Avrom Farm Party](https://avromfarmparty.com), an annual music and food festival I cofounded
 - [Mirror Sound](https://store.spencertweedy.com/products/mirror-sound-hardcover-book), a book about self-recorded music I co-created
 - [The Pocket](https://pocketchicago.com/), a recording studio in Chicago I co-manage
+- [drumprints]({% link pages/drumprints.html %}), royalty-free drum samples
 - [Observations]({% link pages/observations/index.html %}), a now-defunct daily list blog and [two chapbooks](https://store.spencertweedy.com/collections/all)
 
 ### A timeline, why not?
@@ -57,7 +58,6 @@ Thank you!
 
 ### Other Hare-Brained Schemes and Experiments
 
-- **drumprints** is a series of [drum samples]({% link pages/drumprints.html %}) released for free for use under the Creative Commons CC-BY license.
 - **Spoon's General Store** (2022), an online store of artists’ goods. Some remnant of my grandfather’s (and great-grandfather’s and great-uncles’) DNA is in me, calling me to experiment in curated retail… (They ran department stores in Chicago in the twentieth century.) I didn’t succeed in getting Spoon’s General Store past one season, but I learned a lot by working on it.
 - **Chicago Service Relief** was a [directory](https://chicagoservicerelief.com/) of online fundraisers for bars and restaurants and their staff that I compiled during the COVID pandemic, to help people navigate them and hopefully donate more. I made the code open source, and some people in other cities adapted it for their own communities.
 - **Fjord Audio.** In 2018, I ran a successful [Kickstarter campaign](https://www.kickstarter.com/projects/spencertweedy/fjord-xlr-classic-microphone-cables) to make cotton-covered microphone cables in collaboration with [Conway Electric](https://conwaygoods.com/). I produced the original run of 500 cables and made a [campaign video](https://youtu.be/cpdUxP-FnNs?si=mZvrXYjqqS52u6YL) with my grandpa Peter, and left it at that. As cool as the cables were, I could never get over the feeling that I was selling something people didn’t truly need. But there’s still at least one audio electronics project I’d love to work on.
